@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+data/
+checkpoints/
+*.pt
+*.safetensors
+*_adapter/
+vlm_lora/
+.DS_Store
